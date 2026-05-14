@@ -15,15 +15,11 @@ Inspired by [Moises AI](https://moises.ai), this project brings stem separation,
 
 ## 📸 Screenshots
 
-> **Upload & Controls**
+> **UI**
 
 <!-- Add screenshot of input panel here -->
-![Input Panel](docs/screenshots/input_panel.png)
+<img width="1919" height="1032" alt="image" src="https://github.com/user-attachments/assets/3c8738f5-ecc9-4d74-8620-1f5250bcee1f" />
 
-> **Playback Dashboard**
-
-<!-- Add screenshot of playback panel here -->
-![Playback Dashboard](docs/screenshots/playback_dashboard.png)
 
 ---
 
@@ -220,35 +216,9 @@ Processing Time:  ~85 sec  (free T4 GPU)
 
 | Role | Name |
 |---|---|
-| Project Lead | *Your Name* |
-| Contributors | *Open to contributions — see below* |
+| Project Lead O | Olya |
+| Project Lead A | Andrii |
 
----
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome.
-
-1. Fork the repository.
-2. Create a feature branch: `git checkout -b feature/my-feature`
-3. Commit your changes: `git commit -m 'Add my feature'`
-4. Push to the branch: `git push origin feature/my-feature`
-5. Open a Pull Request.
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
----
-
-## 🙏 Acknowledgements
-
-- [Demucs](https://github.com/facebookresearch/demucs) by Meta Research for the stem separation model.
-- [Moises AI](https://moises.ai) for the product inspiration.
-- [librosa](https://librosa.org) for audio analysis utilities.
-- [Gradio](https://gradio.app) for making ML demos accessible.
 
 ---
 
