@@ -1,0 +1,9 @@
+demucs
+librosa
+gradio
+soundfile
+yt-dlp
+pydub
+torch
+torchaudio
+ffmpeg-python
